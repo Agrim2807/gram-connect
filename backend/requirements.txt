@@ -6,7 +6,6 @@ pandas
 fastapi
 python-multipart
 uvicorn
-torch
 openai-whisper
 imageio-ffmpeg
 pillow
